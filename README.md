@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-# ⛽ Monitor de precios de gasolina en CDMX
+ HEAD
+# Monitor de precios de gasolina en CDMX
 
 Proyecto que descarga precios reales y públicos de gasolina (regular, premium, diésel)
 en estaciones de servicio de la Ciudad de México, usando la fuente de datos oficial y
