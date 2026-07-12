@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⛽ Monitor de precios de gasolina en CDMX
 
 Proyecto que descarga precios reales y públicos de gasolina (regular, premium, diésel)
@@ -83,3 +84,7 @@ gas-price-monitor/
 - Los precios se actualizan oficialmente 6 veces al día (1:00, 6:00, 8:00, 11:00,
   15:00, 19:00 hrs), así que correr el script más de una vez al día es válido si
   quieres capturar variaciones intradía.
+=======
+# Sistema-de-monitoreo-de-precios-de-gasolina-en-CDMX-
+un sistema de monitoreo de precios de gasolina en CDMX (Node.js, SQLite, Power BI) que consume datos oficiales de la CRE vía XML, procesando y almacenando el histórico de más de 700 estaciones de servicio para analizar tendencias de precio por zona y tipo de combustible.
+>>>>>>> b9e5d186f816dc88d962fa0a952775d2afd6c106
