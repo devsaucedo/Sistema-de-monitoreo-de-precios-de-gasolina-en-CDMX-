@@ -1,0 +1,20 @@
+{
+  "name": "gas-price-monitor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "fetch": "node scripts/fetch-precios.js",
+    "export": "node scripts/export-csv.js",
+    "server": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.2.1",
+    "xml2js": "^0.6.2"
+  }
+}
